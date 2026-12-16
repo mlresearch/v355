@@ -1,0 +1,96 @@
+---
+booktitle: Proceedings of The 17th International Conference on Grammatical Inference
+shortname: ICGI
+conference_number: '17'
+sections:
+- name: Preface
+  title: Preface
+- name: Contributed Papers
+  title: Contributed Papers
+volume: '355'
+year: '2026'
+start: 2026-10-26
+end: 2026-10-28
+published: 2026-12-16
+layout: proceedings
+series: Proceedings of Machine Learning Research
+publisher: PMLR
+issn: 2640-3498
+id: ICGI-2026
+month: 0
+cycles: false
+bibtex_editor: Moerman, Joshua and Verwer, Sicco
+editor:
+- given: Joshua
+  family: Moerman
+- given: Sicco
+  family: Verwer
+title: Proceedings of Machine Learning Research
+description: |
+  Proceedings of The 17th International Conference on Grammatical Inference
+    Held in TU Delft, Delft, The Netherlands on 26-28 October 2026
+
+  Published as Volume 355 by the Proceedings of Machine Learning Research on 16 December 2026.
+
+  Volume Edited by:
+    Joshua Moerman
+    Sicco Verwer
+
+  Series Editors:
+    Tegan Emerson
+    Hoel Kervadec
+    Neil D. Lawrence
+date_str: 26--28 Oct
+url: https://proceedings.mlr.press
+author:
+  name: PMLR
+baseurl: "/v355"
+twitter_username: MLResearchPress
+github_username: mlresearch
+markdown: kramdown
+exclude:
+- README.md
+- Gemfile
+- ".gitignore"
+plugins:
+- jekyll-feed
+- jekyll-seo-tag
+- jekyll-remote-theme
+remote_theme: mlresearch/jekyll-theme
+style: pmlr
+permalink: "/:title.html"
+ghub:
+  edit: true
+  repository: v355
+display:
+  copy_button:
+    bibtex: true
+    endnote: true
+    apa: true
+  comments: false
+volume_type: Volume
+volume_dir: v355
+email: ''
+conference:
+  name: International Conference on Grammatical Inference
+  url: https://icgi2026.tudelft.nl
+  location: TU Delft, Delft, The Netherlands
+  dates:
+  - 2026-10-26
+  - 2026-10-27
+  - 2026-10-28
+analytics:
+  google:
+    tracking_id: UA-92432422-1
+link_visibility:
+  openreview: true
+  pdf: true
+  supplementary: true
+  software: true
+  video: true
+  arxiv: true
+  doi: true
+  website: true
+orig_bibfile: icgi26_clean.bib
+# Site settings
+# Original source:  icgi26_clean.bib
